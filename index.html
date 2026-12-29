@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Ealastro</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="El cielo es gratis. El software, también. Muy pronto.">
+<meta name="theme-color" content="#0a192d">
+<link rel="canonical" href="https://ealastro.com/">
+<script>if(!/^(es|ast|gl|ca|eu)/i.test(navigator.language||'es'))document.documentElement.lang='en'</script>
+<link rel="icon" href="favicon.ico">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<style>
+@font-face{font-family:Quicksand;src:url(fonts/quicksand-latin-wght-normal.woff2) format("woff2");font-weight:300 700;font-display:swap}
+@font-face{font-family:Figtree;src:url(fonts/figtree-latin-wght-normal.woff2) format("woff2");font-weight:300 900;font-display:swap}
+*{box-sizing:border-box}
+html{color-scheme:dark}
+html[lang=es] span[lang=en],html[lang=en] span[lang=es]{display:none}
+body{margin:0;min-height:100svh;display:flex;flex-direction:column;color:#fff;font:19px/1.45 Figtree,system-ui,sans-serif;background:#0a192d url(img/lago.webp) 50% 68%/cover}
+body::before{content:"";position:fixed;inset:0;background:linear-gradient(#0a192d99,#0a192d59 40%,#0a192dcc)}
+header,main{position:relative;width:100%;max-width:1360px;margin-inline:auto;padding-inline:clamp(16px,4vw,48px)}
+header{padding-block:20px}
+header img{display:block;height:42px;width:auto}
+main{flex:1;display:grid;align-content:center;padding-block:24px 12svh}
+h1{margin:0;font:700 clamp(36px,5.4vw,76px)/1.04 Quicksand,Figtree,sans-serif;letter-spacing:-.02em;text-wrap:balance}
+h1 b{color:#ffd277}
+p{margin:20px 0 0;color:#dbe6f7}
+@media(max-width:560px){body{background-image:url(img/lago-movil.webp)}header img{height:34px}}
+</style>
+</head>
+<body>
+<header><img src="img/ealastro.svg" width="215" height="42" alt="Ealastro"></header>
+<main>
+ <h1><span lang="es">El cielo es gratis. <br><b>El software, también.</b></span><span lang="en">The sky is free. <br><b>So is the software.</b></span></h1>
+ <p><span lang="es">Muy pronto.</span><span lang="en">Coming soon.</span></p>
+</main>
+</body>
+</html>
